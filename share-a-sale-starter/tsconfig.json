@@ -1,0 +1,1 @@
+{ "compilerOptions": { "checkJs": true, "allowJs": true, "noEmit": true, "strict": false, "target": "es2022", "module": "nodenext", "moduleResolution": "nodenext", "skipLibCheck": true, "types": ["node"] }, "include": ["src/calls.mjs", "src/server.mjs"] }

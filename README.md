@@ -19,3 +19,5 @@ Read the individual README before running a starter. Use synthetic fixtures or a
 The examples are educational reference implementations, not production services, security certifications, accounting advice, or official Stripe products.
 
 Each starter includes its own MIT license.
+
+- [How much of this sale is really yours?](https://agenticfinancehq.com/resources/how-much-of-this-sale-is-yours) ([share-a-sale-starter](share-a-sale-starter/))

@@ -1,0 +1,19 @@
+{
+  "name": "share-a-sale",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Take one payment, send each seller their share, and take it back when the customer gets a refund. Reference code for Stripe Connect.",
+  "license": "MIT",
+  "author": "Michael Stanat",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "demo": "node --disable-warning=ExperimentalWarning demo.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.mjs",
+    "types": "tsc -p tsconfig.json",
+    "start": "node src/server.mjs",
+    "check": "node check-books.mjs"
+  },
+  "dependencies": { "stripe": "23.4.0" },
+  "devDependencies": { "@types/node": "22.19.3", "typescript": "5.9.3" }
+}
