@@ -1,0 +1,12 @@
+[
+  {"id": "capital-letter", "ok": false, "file": "src/server.mjs", "find": "import('./order-number.mjs')", "replace": "import('./Order-number.mjs')"},
+  {"id": "new-color", "ok": true, "file": "src/server.mjs", "find": "background:#245", "replace": "background:#263"},
+  {"id": "cents", "ok": false, "file": "src/server.mjs", "find": "unit_amount: PRICE * 100", "replace": "unit_amount: PRICE"},
+  {"id": "renamed-setting", "ok": false, "file": "src/settings.mjs", "find": "need('STRIPE_WEBHOOK_SECRET')", "replace": "env.STRIPE_SIGNING_SECRET"},
+  {"id": "button-text", "ok": true, "file": "src/server.mjs", "find": "<button>Buy now</button>", "replace": "<button>Send me the box</button>"},
+  {"id": "twice", "ok": false, "file": "src/server.mjs", "find": "where id = $1 and state = 'waiting'\", [id, s.payment_intent]", "replace": "where id = $1\", [id, s.payment_intent]"},
+  {"id": "refund", "ok": false, "file": "src/server.mjs", "find": "payment_intent: order.payment}", "replace": "payment_intent: order.session}"},
+  {"id": "old-table", "ok": false, "file": "src/server.mjs", "find": "insert into orders (id, state) values ($1, 'waiting')", "replace": "insert into orders (id, state, gift_note) values ($1, 'waiting', '')"},
+  {"id": "laptop-address", "ok": false, "file": "src/server.mjs", "find": "success_url: `${set.site}/thanks", "replace": "success_url: `http://localhost:3000/thanks"},
+  {"id": "trust-everyone", "ok": false, "file": "src/server.mjs", "find": "stripe.webhooks.constructEvent(body, q.headers['stripe-signature'], set.webhookSecret)", "replace": "JSON.parse(body)"}
+]

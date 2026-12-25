@@ -1,0 +1,11 @@
+{
+ "ch_sample_jacket": {"sale": "physical", "what": "Rain jacket, navy, size M", "paid_on": "November 9, 2026", "customer": "Jordan Sample", "customer_is_right": false,
+  "events": [["November 10, 2026", "We handed the parcel to the carrier"], ["November 14, 2026", "The carrier delivered it to the billing address, and Jordan Sample signed"], ["November 16, 2026", "The customer wrote that the blue is darker than expected, and asked to swap it"]],
+  "proof": {"tracking": {"file": "tracking.pdf"}, "tracking_number": {"text": "SAMPLE0123456789, Sample Carrier"}, "address_match": {"text": "12 Example Street, Springfield, IL 62701. Same as the billing address."}, "signature": {"file": "signature.pdf"}, "messages": {"file": "messages.pdf"}}},
+ "ch_sample_lamp": {"sale": "physical", "what": "Desk lamp, brass", "paid_on": "November 2, 2026", "customer": "Sam Sample", "customer_is_right": true,
+  "events": [["November 6, 2026", "The lamp was delivered"], ["November 7, 2026", "The customer sent photos of a broken lamp"], ["November 12, 2026", "The customer wrote again. Nobody had answered"]],
+  "proof": {"product_page": {"text": "Desk lamp in brass, 40 cm high."}, "messages": {"file": "messages.pdf"}}},
+ "ch_sample_template": {"sale": "digital", "what": "Budget template, download", "paid_on": "November 11, 2026", "customer": "Alex Sample", "customer_is_right": false,
+  "events": [["November 11, 2026", "The customer downloaded the file, 4 minutes after paying"]],
+  "proof": {"log": {"text": "November 11, 2026, 10:04, download, IP address 203.0.113.7"}, "ip": {"text": "203.0.113.7"}, "messages": {"text": "The customer did not contact us."}}}
+}

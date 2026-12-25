@@ -1,0 +1,14 @@
+# The same thing with passwords and https switched on. Still one machine, and still with OpenSearch's demo certificates:
+# replace those before real payments go in. Set OPENSEARCH_INITIAL_ADMIN_PASSWORD in .env first (long and random).
+name: declines-secure
+services:
+  opensearch:
+    image: opensearchproject/opensearch:3.10.1
+    environment:
+      discovery.type: single-node
+      OPENSEARCH_INITIAL_ADMIN_PASSWORD: ${OPENSEARCH_INITIAL_ADMIN_PASSWORD:?set it in .env}
+      OPENSEARCH_JAVA_OPTS: -Xms768m -Xmx768m
+    ports: ["127.0.0.1:9201:9200"]
+    volumes: ["data:/usr/share/opensearch/data"]
+volumes:
+  data:

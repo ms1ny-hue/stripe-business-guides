@@ -1,0 +1,18 @@
+{
+ "sales": 323800,
+ "card_fees": -9992,
+ "refunds": -12900,
+ "disputes": -16500,
+ "dispute_fees": -1500,
+ "other_fees": 0,
+ "held": 0,
+ "other": {},
+ "counts": {
+  "sales": 20,
+  "refunds": 2,
+  "disputes": 1
+ },
+ "explained": 282908,
+ "unexplained": 0,
+ "problems": []
+}

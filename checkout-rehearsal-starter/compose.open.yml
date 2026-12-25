@@ -1,0 +1,6 @@
+# To walk through the shop yourself: SHOP_IMAGE=... docker compose -f compose.yml -f compose.open.yml up shop
+# Then open http://localhost:3000. The payment page is the pretend one, on port 4010.
+services:
+  shop: {ports: ['127.0.0.1:3000:3000'], networks: [room, front], environment: {SITE_URL: 'http://localhost:3000'}}
+  pretend-stripe: {ports: ['127.0.0.1:4010:4010'], networks: [room, front], environment: {PAGE_AT: 'http://localhost:4010'}}
+networks: {front: {}}

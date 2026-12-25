@@ -1,0 +1,254 @@
+[
+ {
+  "shop": "page",
+  "storm": "calm",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "page",
+  "storm": "closed_tab",
+  "owed": 1,
+  "got": 0,
+  "verdict": "lost"
+ },
+ {
+  "shop": "page",
+  "storm": "twice",
+  "owed": 1,
+  "got": 2,
+  "verdict": "twice"
+ },
+ {
+  "shop": "page",
+  "storm": "goods_down",
+  "owed": 1,
+  "got": 0,
+  "verdict": "lost"
+ },
+ {
+  "shop": "page",
+  "storm": "falls_over",
+  "owed": 1,
+  "got": 0,
+  "verdict": "lost"
+ },
+ {
+  "shop": "page",
+  "storm": "falls_over_late",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "page",
+  "storm": "message_lost",
+  "owed": 1,
+  "got": 0,
+  "verdict": "lost"
+ },
+ {
+  "shop": "page",
+  "storm": "forged",
+  "owed": 0,
+  "got": 1,
+  "verdict": "given_away"
+ },
+ {
+  "shop": "page",
+  "storm": "bank_says_no",
+  "owed": 0,
+  "got": 1,
+  "verdict": "given_away"
+ },
+ {
+  "shop": "message",
+  "storm": "calm",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "message",
+  "storm": "closed_tab",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "message",
+  "storm": "twice",
+  "owed": 1,
+  "got": 2,
+  "verdict": "twice"
+ },
+ {
+  "shop": "message",
+  "storm": "goods_down",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "message",
+  "storm": "falls_over",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "message",
+  "storm": "falls_over_late",
+  "owed": 1,
+  "got": 2,
+  "verdict": "twice"
+ },
+ {
+  "shop": "message",
+  "storm": "message_lost",
+  "owed": 1,
+  "got": 0,
+  "verdict": "lost"
+ },
+ {
+  "shop": "message",
+  "storm": "forged",
+  "owed": 0,
+  "got": 1,
+  "verdict": "given_away"
+ },
+ {
+  "shop": "message",
+  "storm": "bank_says_no",
+  "owed": 0,
+  "got": 1,
+  "verdict": "given_away"
+ },
+ {
+  "shop": "memory",
+  "storm": "calm",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "memory",
+  "storm": "closed_tab",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "memory",
+  "storm": "twice",
+  "owed": 1,
+  "got": 2,
+  "verdict": "twice"
+ },
+ {
+  "shop": "memory",
+  "storm": "goods_down",
+  "owed": 1,
+  "got": 0,
+  "verdict": "lost"
+ },
+ {
+  "shop": "memory",
+  "storm": "falls_over",
+  "owed": 1,
+  "got": 0,
+  "verdict": "lost"
+ },
+ {
+  "shop": "memory",
+  "storm": "falls_over_late",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "memory",
+  "storm": "message_lost",
+  "owed": 1,
+  "got": 0,
+  "verdict": "lost"
+ },
+ {
+  "shop": "memory",
+  "storm": "forged",
+  "owed": 0,
+  "got": 0,
+  "verdict": "ok"
+ },
+ {
+  "shop": "memory",
+  "storm": "bank_says_no",
+  "owed": 0,
+  "got": 1,
+  "verdict": "given_away"
+ },
+ {
+  "shop": "good",
+  "storm": "calm",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "good",
+  "storm": "closed_tab",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "good",
+  "storm": "twice",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "good",
+  "storm": "goods_down",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "good",
+  "storm": "falls_over",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "good",
+  "storm": "falls_over_late",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "good",
+  "storm": "message_lost",
+  "owed": 1,
+  "got": 1,
+  "verdict": "ok"
+ },
+ {
+  "shop": "good",
+  "storm": "forged",
+  "owed": 0,
+  "got": 0,
+  "verdict": "ok"
+ },
+ {
+  "shop": "good",
+  "storm": "bank_says_no",
+  "owed": 0,
+  "got": 0,
+  "verdict": "ok"
+ }
+]

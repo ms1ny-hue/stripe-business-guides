@@ -1,0 +1,23 @@
+{
+ "flags": [
+  {"cents":4728,"micros":47280000,"flag":"watch"},
+  {"cents":4728,"micros":47280001,"flag":"loses"},
+  {"cents":4728,"micros":23640000,"flag":"watch"},
+  {"cents":4728,"micros":23639999,"flag":"fine"},
+  {"cents":0,"micros":1,"flag":"no_payment"},
+  {"cents":-172,"micros":5000000,"flag":"no_payment"},
+  {"cents":4728,"micros":0,"flag":"unused"},
+  {"cents":0,"micros":0,"flag":"none"},
+  {"cents":-172,"micros":0,"flag":"none"},
+  {"cents":1,"micros":1,"flag":"fine"}
+ ],
+ "chats": [
+  {"id":"cus_demo01","keep":null,"tokens":{"input":667580,"output":17400},"micros":215055300},
+  {"id":"cus_demo01","keep":10,"tokens":{"input":238940,"output":17400},"micros":92892900},
+  {"id":"cus_demo03","keep":20,"tokens":{"input":397440,"output":14520},"micros":98708400},
+  {"id":"cus_demo06","keep":null,"tokens":{"input":2310,"output":270},"micros":26352000},
+  {"id":"cus_demo06","keep":1,"tokens":{"input":2180,"output":270},"micros":25416000},
+  {"id":"cus_demo21","keep":3,"tokens":{"input":17079,"output":2405},"micros":5500656},
+  {"id":"cus_demo40","keep":0,"tokens":{"input":2556,"output":484},"micros":373200}
+ ]
+}

@@ -1,0 +1,5 @@
+id,Customer Name,Customer Email,Amount Due,Due Date (UTC)
+in_sample01,Daniel Okafor,daniel.okafor@example.com,412.50,2026-11-10
+in_sample02,Elena Rossi,elena.rossi@example.com,1280.00,2026-10-28
+in_sample03,Lucas Moreau,lucas.moreau@example.com,64.15,2026-12-12
+in_sample04,Daniel Okafor,daniel.okafor@example.com,89.00,2026-12-30

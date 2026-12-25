@@ -1,0 +1,18 @@
+# FOR THIS DEMO ONLY. There is no password: the security part is switched off, and made-up data is all it should ever hold.
+# Only this computer can reach it (127.0.0.1). Never change that line, and never load real payments here.
+# For real data use compose.secure.yml as the starting point, and read "Before real payments" in the README.
+name: declines-demo
+services:
+  opensearch:
+    image: opensearchproject/opensearch:3.10.1
+    environment:
+      discovery.type: single-node
+      DISABLE_SECURITY_PLUGIN: "true"
+      DISABLE_INSTALL_DEMO_CONFIG: "true"
+      OPENSEARCH_JAVA_OPTS: -Xms768m -Xmx768m
+    ports: ["127.0.0.1:9200:9200"]
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf 'http://localhost:9200/_cluster/health?wait_for_status=yellow&timeout=5s' > /dev/null"]
+      interval: 5s
+      timeout: 10s
+      retries: 30

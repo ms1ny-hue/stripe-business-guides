@@ -1,0 +1,11 @@
+{
+  "name": "checkout-rehearsal-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rehearse every update of a shop with ten pretend sales before customers get it. Runs offline.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {"test": "node --test test/*.test.mjs"},
+  "dependencies": {"pg": "8.23.1", "stripe": "23.4.0"}
+}

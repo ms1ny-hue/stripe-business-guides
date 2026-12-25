@@ -1,0 +1,62 @@
+# Fixed passwords, this computer only, nothing is kept. See README.md in this folder.
+name: local-langfuse
+x-env: &env
+  NEXTAUTH_URL: http://localhost:3100
+  NEXTAUTH_SECRET: local-only-secret
+  DATABASE_URL: postgresql://postgres:postgres@postgres:5432/postgres
+  SALT: local-only-salt
+  ENCRYPTION_KEY: "0000000000000000000000000000000000000000000000000000000000000000"
+  TELEMETRY_ENABLED: "false"
+  CLICKHOUSE_MIGRATION_URL: clickhouse://clickhouse:9000
+  CLICKHOUSE_URL: http://clickhouse:8123
+  CLICKHOUSE_USER: clickhouse
+  CLICKHOUSE_PASSWORD: clickhouse
+  CLICKHOUSE_CLUSTER_ENABLED: "false"
+  LANGFUSE_S3_EVENT_UPLOAD_BUCKET: langfuse
+  LANGFUSE_S3_EVENT_UPLOAD_REGION: auto
+  LANGFUSE_S3_EVENT_UPLOAD_ACCESS_KEY_ID: local
+  LANGFUSE_S3_EVENT_UPLOAD_SECRET_ACCESS_KEY: local-secret
+  LANGFUSE_S3_EVENT_UPLOAD_ENDPOINT: http://s3:9090
+  LANGFUSE_S3_EVENT_UPLOAD_FORCE_PATH_STYLE: "true"
+  LANGFUSE_S3_EVENT_UPLOAD_PREFIX: events/
+  LANGFUSE_S3_MEDIA_UPLOAD_BUCKET: langfuse
+  LANGFUSE_S3_MEDIA_UPLOAD_REGION: auto
+  LANGFUSE_S3_MEDIA_UPLOAD_ACCESS_KEY_ID: local
+  LANGFUSE_S3_MEDIA_UPLOAD_SECRET_ACCESS_KEY: local-secret
+  LANGFUSE_S3_MEDIA_UPLOAD_ENDPOINT: http://s3:9090
+  LANGFUSE_S3_MEDIA_UPLOAD_FORCE_PATH_STYLE: "true"
+  LANGFUSE_S3_MEDIA_UPLOAD_PREFIX: media/
+  REDIS_HOST: redis
+  REDIS_PORT: "6379"
+  REDIS_AUTH: localredis
+  LANGFUSE_INIT_ORG_ID: guide-org
+  LANGFUSE_INIT_ORG_NAME: Guide
+  LANGFUSE_INIT_PROJECT_ID: guide-project
+  LANGFUSE_INIT_PROJECT_NAME: Guide
+  LANGFUSE_INIT_PROJECT_PUBLIC_KEY: pk-lf-guide-local
+  LANGFUSE_INIT_PROJECT_SECRET_KEY: sk-lf-guide-local
+  LANGFUSE_INIT_USER_EMAIL: guide@example.com
+  LANGFUSE_INIT_USER_NAME: Guide
+  LANGFUSE_INIT_USER_PASSWORD: local-only-password
+x-need: &need
+  postgres: {condition: service_healthy}
+  redis: {condition: service_healthy}
+  clickhouse: {condition: service_healthy}
+  s3: {condition: service_started}
+services:
+  web: {image: "langfuse/langfuse:4", environment: *env, depends_on: *need, ports: ["127.0.0.1:3100:3000"]}
+  worker: {image: "langfuse/langfuse-worker:4", environment: *env, depends_on: *need}
+  s3: {image: "adobe/s3mock:latest", environment: {initialBuckets: langfuse, COM_ADOBE_TESTING_S3MOCK_STORE_INITIAL_BUCKETS: langfuse, COM_ADOBE_TESTING_S3MOCK_DOMAIN_INITIAL_BUCKETS: langfuse, JAVA_TOOL_OPTIONS: "-Xmx300m"}}
+  redis:
+    image: redis:7
+    command: ["--requirepass", "localredis", "--maxmemory-policy", "noeviction"]
+    healthcheck: {test: ["CMD", "redis-cli", "ping"], interval: 3s, retries: 20}
+  postgres:
+    image: postgres:17-alpine
+    environment: {POSTGRES_PASSWORD: postgres, TZ: UTC, PGTZ: UTC}
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U postgres"], interval: 3s, retries: 20}
+  clickhouse:
+    image: clickhouse/clickhouse-server:26.3.62.3
+    user: "101:101"
+    environment: {CLICKHOUSE_DB: default, CLICKHOUSE_USER: clickhouse, CLICKHOUSE_PASSWORD: clickhouse}
+    healthcheck: {test: "wget --no-verbose --tries=1 --spider http://localhost:8123/ping || exit 1", interval: 5s, retries: 20, start_period: 5s}

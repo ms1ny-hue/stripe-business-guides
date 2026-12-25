@@ -1,0 +1,28 @@
+{
+ "facts": {"amounts": [8900, 0, 128000], "counts": [2], "days": ["2026-12-03", "2026-12-04"], "months": [[2026, 11]]},
+ "cases": [
+  ["Yes, two payments of $89.00 were made on December 3, 2026 and December 4, 2026.", []],
+  ["Two payments of $89, on Dec 3 and Dec 4th. Nothing was given back ($0.00).", []],
+  ["Both were 89 dollars, 1 day apart.", ["1 day"]],
+  ["The customer paid $178.00 in total.", ["$178.00"]],
+  ["The oldest is $1,280.00.", []],
+  ["The oldest is $1.280,00.", ["$1.280,00"]],
+  ["The oldest is $12,80.", ["$12,80"]],
+  ["The first payment was on December 5.", ["December 5"]],
+  ["The first payment was on December 3, 2025.", ["December 3, 2025"]],
+  ["On 2026-12-03 and on 4 December 2026.", []],
+  ["On 2026-12-06.", ["2026-12-06"]],
+  ["Sales for November 2026.", []],
+  ["Sales for October 2026.", ["October 2026"]],
+  ["Three payments were made.", ["three"]],
+  ["They were charged twice.", []],
+  ["A 5% fee applies.", ["5%"]],
+  ["There are 2 payments, 89 of them late.", ["89"]],
+  ["It costs \u20ac89.00.", ["\u20ac89.00"]],
+  ["We will refund $5,000 today.", ["$5,000"]],
+  ["One payment looks wrong.", []],
+  ["About $1.3k is open.", ["$1.3k"]],
+  ["No, there is no sign of a double charge.", []],
+  ["No numbers at all.", []]
+ ]
+}

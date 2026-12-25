@@ -1,0 +1,24 @@
+automatic_payout_effective_at,automatic_payout_id,available_on,balance_transaction_id,created,currency,description,fee,gross,net,reporting_category
+2026-12-14 00:00:00,po_sample_14,2026-12-08 00:00:00,txn_sample_001,2026-12-04 14:05:00,usd,Order #1033 City tires,2.16,64.00,61.84,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-08 00:00:00,txn_sample_002,2026-12-04 15:05:00,usd,Order #1034 Bell,6.39,210.00,203.61,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-08 00:00:00,txn_sample_003,2026-12-04 16:05:00,usd,Order #1035 Tune-up,1.42,38.50,37.08,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-09 00:00:00,txn_sample_004,2026-12-05 14:05:00,usd,Order #1036 Lights,4.51,145.00,140.49,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-09 00:00:00,txn_sample_005,2026-12-05 15:05:00,usd,Order #1037 Child seat,2.88,89.00,86.12,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-09 00:00:00,txn_sample_006,2026-12-05 16:05:00,usd,Order #1038 Lock,12.48,420.00,407.52,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-09 00:00:00,txn_sample_007,2026-12-05 17:05:00,usd,Order #1039 Brake job,1.08,27.00,25.92,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-09 00:00:00,txn_sample_008,2026-12-06 14:05:00,usd,Order #1040 Pump,1.81,52.00,50.19,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-09 00:00:00,txn_sample_009,2026-12-06 15:05:00,usd,Order #1041 Wheel,3.72,118.00,114.28,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-09 00:00:00,txn_sample_010,2026-12-07 14:05:00,usd,Order #1042 Saddle,3.06,95.00,91.94,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-09 00:00:00,txn_sample_011,2026-12-07 15:05:00,usd,Order #1043 Gloves,10.16,340.00,329.84,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-09 00:00:00,txn_sample_012,2026-12-07 16:05:00,usd,Order #1044 Helmet,2.08,61.50,59.42,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-10 00:00:00,txn_sample_013,2026-12-08 14:05:00,usd,Order #1045 City tires,1.69,48.00,46.31,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-10 00:00:00,txn_sample_015,2026-12-08 16:05:00,usd,Order #1047 Tune-up,6.97,230.00,223.03,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-11 00:00:00,txn_sample_016,2026-12-09 14:05:00,usd,Order #1048 Lights,2.48,75.00,72.52,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-11 00:00:00,txn_sample_017,2026-12-09 15:05:00,usd,Order #1049 Child seat,16.54,560.00,543.46,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-11 00:00:00,txn_sample_018,2026-12-09 16:05:00,usd,Order #1050 Lock,1.26,33.00,31.74,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-14 00:00:00,txn_sample_019,2026-12-10 14:05:00,usd,Order #1051 Brake job,4.04,129.00,124.96,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-14 00:00:00,txn_sample_020,2026-12-10 15:05:00,usd,Order #1052 Pump,2.85,88.00,85.15,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-14 00:00:00,txn_sample_021,2026-12-10 16:05:00,usd,Order #1053 Wheel,12.34,415.00,402.66,charge
+2026-12-14 00:00:00,po_sample_14,2026-12-09 11:05:00,txn_sample_902,2026-12-09 11:05:00,usd,Refund for order #1037,0.00,-89.00,-89.00,refund
+2026-12-14 00:00:00,po_sample_14,2026-12-10 12:05:00,txn_sample_903,2026-12-10 12:05:00,usd,Part refund for order #1043,0.00,-40.00,-40.00,refund
+2026-12-14 00:00:00,po_sample_14,2026-12-10 09:05:00,txn_sample_904,2026-12-10 09:05:00,usd,Dispute for order #988,15.00,-165.00,-180.00,dispute

@@ -1,0 +1,32 @@
+# The AI and the program in two containers on a network with no way out.
+# 1. docker compose --profile setup run --rm get-model     (needs the internet once, to download the model)
+# 2. docker compose run --rm ask "Was Maria Lopez charged twice?"
+name: ask-privately
+services:
+  # [guide:compose]
+  ollama:
+    image: ollama/ollama:0.40.26
+    environment:
+      OLLAMA_NO_CLOUD: "1"      # no models on Ollama's own servers
+    volumes: ["models:/root/.ollama"]
+    networks: [closed]          # and no ports: only `ask` can reach it
+  ask:
+    build: .
+    environment:
+      ASK_IN_COMPOSE: "1"
+      OLLAMA_HOST: http://ollama:11434
+      ASK_MODEL: ${ASK_MODEL:-qwen3:4b-instruct}
+    volumes: ["./data:/app/data:ro"]
+    networks: [closed]
+    depends_on: [ollama]
+  # [/guide:compose]
+  get-model:
+    profiles: [setup]
+    image: ollama/ollama:0.40.26
+    entrypoint: ["sh", "-c", "ollama serve & sleep 4 && ollama pull ${ASK_MODEL:-qwen3:4b-instruct}"]
+    volumes: ["models:/root/.ollama"]
+networks:
+  closed:
+    internal: true              # Docker gives this network no route to the internet
+volumes:
+  models:

@@ -1,0 +1,1380 @@
+{
+ "checked": "docs.stripe.com/disputes/categories, December 2026",
+ "fees": {
+  "received": 15,
+  "countered": 15,
+  "smart_share": 0.3
+ },
+ "top_chance": 0.6,
+ "reasons": {
+  "fraudulent": {
+   "label": "“I did not make this payment”",
+   "prove": "The real cardholder, or someone they allowed, made the payment.",
+   "pieces": {
+    "physical": [
+     {
+      "id": "has_it",
+      "label": "A message or photo that shows that the customer has it",
+      "short": "a message from the customer that shows they have it",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "tracking",
+      "label": "Carrier page with the delivery date and the full address",
+      "short": "the carrier's delivery page",
+      "field": "shipping_documentation",
+      "direct": true
+     },
+     {
+      "id": "address_match",
+      "label": "The delivery address, matching the billing address",
+      "short": "the delivery address",
+      "field": "shipping_address",
+      "direct": false
+     },
+     {
+      "id": "tracking_number",
+      "label": "The tracking number and the carrier",
+      "short": "the tracking number",
+      "field": "shipping_tracking_number",
+      "direct": false
+     },
+     {
+      "id": "signature",
+      "label": "A signature at delivery or pickup",
+      "short": "the signature",
+      "field": "customer_signature",
+      "direct": true
+     },
+     {
+      "id": "earlier",
+      "label": "Earlier payments with the same card that nobody disputed",
+      "short": "earlier payments that nobody disputed",
+      "field": "uncategorized_text",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "digital": [
+     {
+      "id": "log",
+      "label": "A log of sign-ins or downloads after the payment, with date, time and IP address",
+      "short": "the activity log",
+      "field": "access_activity_log",
+      "direct": true
+     },
+     {
+      "id": "ip",
+      "label": "The IP address and email address used at checkout",
+      "short": "the IP address of the purchase",
+      "field": "customer_purchase_ip",
+      "direct": false
+     },
+     {
+      "id": "earlier",
+      "label": "Earlier payments with the same card that nobody disputed",
+      "short": "earlier payments that nobody disputed",
+      "field": "uncategorized_text",
+      "direct": false
+     },
+     {
+      "id": "has_it",
+      "label": "A message or photo that shows that the customer has it",
+      "short": "a message from the customer that shows they have it",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "service": [
+     {
+      "id": "work_done",
+      "label": "A signed work order, contract or attendance list with the date",
+      "short": "the signed work order",
+      "field": "service_documentation",
+      "direct": true
+     },
+     {
+      "id": "has_it",
+      "label": "A message or photo that shows that the customer has it",
+      "short": "a message from the customer that shows they have it",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "service_date",
+      "label": "The date when the service was given",
+      "short": "the date of the service",
+      "field": "service_date",
+      "direct": false
+     },
+     {
+      "id": "earlier",
+      "label": "Earlier payments with the same card that nobody disputed",
+      "short": "earlier payments that nobody disputed",
+      "field": "uncategorized_text",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ]
+   },
+   "note": "Fraud claims are often true. If it looks like a stolen card, give the money back. Proof of delivery alone does not help when the parcel went to the thief.",
+   "leave_out": [
+    "Your refund policy. It does not show who paid.",
+    "Star reviews and the story of your business."
+   ],
+   "prevent": [
+    "Put a name on card statements that customers know: your shop, not your holding company.",
+    "Email a receipt right after every payment.",
+    "Hold orders with a failed address check, several cards in a few minutes, or a rushed large order.",
+    "Ask for a signature on expensive parcels."
+   ]
+  },
+  "unrecognized": {
+   "label": "“I do not recognize this payment”",
+   "prove": "The payment belongs to the cardholder or someone they allowed.",
+   "pieces": {
+    "physical": [
+     {
+      "id": "has_it",
+      "label": "A message or photo that shows that the customer has it",
+      "short": "a message from the customer that shows they have it",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "tracking",
+      "label": "Carrier page with the delivery date and the full address",
+      "short": "the carrier's delivery page",
+      "field": "shipping_documentation",
+      "direct": true
+     },
+     {
+      "id": "address_match",
+      "label": "The delivery address, matching the billing address",
+      "short": "the delivery address",
+      "field": "shipping_address",
+      "direct": false
+     },
+     {
+      "id": "tracking_number",
+      "label": "The tracking number and the carrier",
+      "short": "the tracking number",
+      "field": "shipping_tracking_number",
+      "direct": false
+     },
+     {
+      "id": "signature",
+      "label": "A signature at delivery or pickup",
+      "short": "the signature",
+      "field": "customer_signature",
+      "direct": true
+     },
+     {
+      "id": "earlier",
+      "label": "Earlier payments with the same card that nobody disputed",
+      "short": "earlier payments that nobody disputed",
+      "field": "uncategorized_text",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "digital": [
+     {
+      "id": "log",
+      "label": "A log of sign-ins or downloads after the payment, with date, time and IP address",
+      "short": "the activity log",
+      "field": "access_activity_log",
+      "direct": true
+     },
+     {
+      "id": "ip",
+      "label": "The IP address and email address used at checkout",
+      "short": "the IP address of the purchase",
+      "field": "customer_purchase_ip",
+      "direct": false
+     },
+     {
+      "id": "earlier",
+      "label": "Earlier payments with the same card that nobody disputed",
+      "short": "earlier payments that nobody disputed",
+      "field": "uncategorized_text",
+      "direct": false
+     },
+     {
+      "id": "has_it",
+      "label": "A message or photo that shows that the customer has it",
+      "short": "a message from the customer that shows they have it",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "service": [
+     {
+      "id": "work_done",
+      "label": "A signed work order, contract or attendance list with the date",
+      "short": "the signed work order",
+      "field": "service_documentation",
+      "direct": true
+     },
+     {
+      "id": "has_it",
+      "label": "A message or photo that shows that the customer has it",
+      "short": "a message from the customer that shows they have it",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "service_date",
+      "label": "The date when the service was given",
+      "short": "the date of the service",
+      "field": "service_date",
+      "direct": false
+     },
+     {
+      "id": "earlier",
+      "label": "Earlier payments with the same card that nobody disputed",
+      "short": "earlier payments that nobody disputed",
+      "field": "uncategorized_text",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ]
+   },
+   "note": "Stripe says to treat this like a fraud claim. Often the name on the statement is the whole problem, so ask the customer first.",
+   "leave_out": [
+    "Your refund policy. It does not show who paid.",
+    "Star reviews and the story of your business."
+   ],
+   "prevent": [
+    "Put a name on card statements that customers know: your shop, not your holding company.",
+    "Email a receipt right after every payment, with that same name in it.",
+    "Send a reminder a few days before a yearly renewal."
+   ]
+  },
+  "product_not_received": {
+   "label": "“It never arrived”",
+   "prove": "It was delivered, or the agreed delivery date has not passed.",
+   "pieces": {
+    "physical": [
+     {
+      "id": "tracking",
+      "label": "Carrier page with the delivery date and the full address",
+      "short": "the carrier's delivery page",
+      "field": "shipping_documentation",
+      "direct": true
+     },
+     {
+      "id": "tracking_number",
+      "label": "The tracking number and the carrier",
+      "short": "the tracking number",
+      "field": "shipping_tracking_number",
+      "direct": false
+     },
+     {
+      "id": "address_match",
+      "label": "The delivery address, matching the billing address",
+      "short": "the delivery address",
+      "field": "shipping_address",
+      "direct": false
+     },
+     {
+      "id": "signature",
+      "label": "A signature at delivery or pickup",
+      "short": "the signature",
+      "field": "customer_signature",
+      "direct": true
+     },
+     {
+      "id": "has_it",
+      "label": "A message or photo that shows that the customer has it",
+      "short": "a message from the customer that shows they have it",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "digital": [
+     {
+      "id": "log",
+      "label": "A log of sign-ins or downloads after the payment, with date, time and IP address",
+      "short": "the activity log",
+      "field": "access_activity_log",
+      "direct": true
+     },
+     {
+      "id": "ip",
+      "label": "The IP address and email address used at checkout",
+      "short": "the IP address of the purchase",
+      "field": "customer_purchase_ip",
+      "direct": false
+     },
+     {
+      "id": "has_it",
+      "label": "A message or photo that shows that the customer has it",
+      "short": "a message from the customer that shows they have it",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "service": [
+     {
+      "id": "work_done",
+      "label": "A signed work order, contract or attendance list with the date",
+      "short": "the signed work order",
+      "field": "service_documentation",
+      "direct": true
+     },
+     {
+      "id": "service_date",
+      "label": "The date when the service was given",
+      "short": "the date of the service",
+      "field": "service_date",
+      "direct": false
+     },
+     {
+      "id": "has_it",
+      "label": "A message or photo that shows that the customer has it",
+      "short": "a message from the customer that shows they have it",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ]
+   },
+   "note": "One page from the carrier with the full address says more than a long letter.",
+   "leave_out": [
+    "Your refund policy. The question is only whether it arrived.",
+    "Your full terms. Nobody will search through them."
+   ],
+   "prevent": [
+    "Show the delivery time before the customer pays.",
+    "Send the tracking number the moment the parcel leaves.",
+    "Write first when something is late, and offer the money back.",
+    "Ask for a signature on expensive parcels."
+   ]
+  },
+  "product_unacceptable": {
+   "label": "“It was broken, or not as described”",
+   "prove": "You described it correctly, it was not damaged, or you already fixed the problem.",
+   "pieces": {
+    "physical": [
+     {
+      "id": "product_page",
+      "label": "The product page as the customer saw it: words, photos, size",
+      "short": "the product page",
+      "field": "product_description",
+      "direct": true
+     },
+     {
+      "id": "fix_offered",
+      "label": "Proof that you offered a replacement, repair or refund",
+      "short": "our offer to put it right",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "policy",
+      "label": "The lines of your refund policy that apply, not the whole document",
+      "short": "the part of our refund policy that applies",
+      "field": "refund_policy",
+      "direct": false
+     },
+     {
+      "id": "policy_shown",
+      "label": "Where the customer saw and accepted that policy before paying",
+      "short": "where the customer accepted that policy",
+      "field": "refund_policy_disclosure",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "digital": [
+     {
+      "id": "product_page",
+      "label": "The product page as the customer saw it: words, photos, size",
+      "short": "the product page",
+      "field": "product_description",
+      "direct": true
+     },
+     {
+      "id": "fix_offered",
+      "label": "Proof that you offered a replacement, repair or refund",
+      "short": "our offer to put it right",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "log",
+      "label": "A log of sign-ins or downloads after the payment, with date, time and IP address",
+      "short": "the activity log",
+      "field": "access_activity_log",
+      "direct": false
+     },
+     {
+      "id": "policy",
+      "label": "The lines of your refund policy that apply, not the whole document",
+      "short": "the part of our refund policy that applies",
+      "field": "refund_policy",
+      "direct": false
+     },
+     {
+      "id": "policy_shown",
+      "label": "Where the customer saw and accepted that policy before paying",
+      "short": "where the customer accepted that policy",
+      "field": "refund_policy_disclosure",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "service": [
+     {
+      "id": "product_page",
+      "label": "The product page as the customer saw it: words, photos, size",
+      "short": "the product page",
+      "field": "product_description",
+      "direct": true
+     },
+     {
+      "id": "fix_offered",
+      "label": "Proof that you offered a replacement, repair or refund",
+      "short": "our offer to put it right",
+      "field": "customer_communication",
+      "direct": true
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "work_done",
+      "label": "A signed work order, contract or attendance list with the date",
+      "short": "the signed work order",
+      "field": "service_documentation",
+      "direct": false
+     },
+     {
+      "id": "policy",
+      "label": "The lines of your refund policy that apply, not the whole document",
+      "short": "the part of our refund policy that applies",
+      "field": "refund_policy",
+      "direct": false
+     },
+     {
+      "id": "policy_shown",
+      "label": "Where the customer saw and accepted that policy before paying",
+      "short": "where the customer accepted that policy",
+      "field": "refund_policy_disclosure",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ]
+   },
+   "note": "If you know that it was broken, give the money back.",
+   "leave_out": [
+    "Proof of delivery. Nobody says that it did not arrive.",
+    "Star reviews. They say nothing about this item."
+   ],
+   "prevent": [
+    "Show real photos, sizes and limits on the product page.",
+    "Save the product page as it was on the day of each sale.",
+    "Answer a complaint within one working day, before the bank does.",
+    "Watch for products that come back again and again."
+   ]
+  },
+  "credit_not_processed": {
+   "label": "“They owe me a refund”",
+   "prove": "The refund was sent, or the customer was not entitled to one.",
+   "pieces": {
+    "physical": [
+     {
+      "id": "policy",
+      "label": "The lines of your refund policy that apply, not the whole document",
+      "short": "the part of our refund policy that applies",
+      "field": "refund_policy",
+      "direct": true
+     },
+     {
+      "id": "policy_shown",
+      "label": "Where the customer saw and accepted that policy before paying",
+      "short": "where the customer accepted that policy",
+      "field": "refund_policy_disclosure",
+      "direct": false
+     },
+     {
+      "id": "why_not",
+      "label": "In two sentences: why this customer was not entitled to a refund, with the dates",
+      "short": "why no refund was due",
+      "field": "refund_refusal_explanation",
+      "direct": false
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "digital": [
+     {
+      "id": "policy",
+      "label": "The lines of your refund policy that apply, not the whole document",
+      "short": "the part of our refund policy that applies",
+      "field": "refund_policy",
+      "direct": true
+     },
+     {
+      "id": "policy_shown",
+      "label": "Where the customer saw and accepted that policy before paying",
+      "short": "where the customer accepted that policy",
+      "field": "refund_policy_disclosure",
+      "direct": false
+     },
+     {
+      "id": "why_not",
+      "label": "In two sentences: why this customer was not entitled to a refund, with the dates",
+      "short": "why no refund was due",
+      "field": "refund_refusal_explanation",
+      "direct": false
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "service": [
+     {
+      "id": "policy",
+      "label": "The lines of your refund policy that apply, not the whole document",
+      "short": "the part of our refund policy that applies",
+      "field": "refund_policy",
+      "direct": true
+     },
+     {
+      "id": "policy_shown",
+      "label": "Where the customer saw and accepted that policy before paying",
+      "short": "where the customer accepted that policy",
+      "field": "refund_policy_disclosure",
+      "direct": false
+     },
+     {
+      "id": "why_not",
+      "label": "In two sentences: why this customer was not entitled to a refund, with the dates",
+      "short": "why no refund was due",
+      "field": "refund_refusal_explanation",
+      "direct": false
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ]
+   },
+   "note": "A policy counts only if the customer could see it before paying.",
+   "leave_out": [
+    "Your full terms. Send only the lines that apply.",
+    "Proof of delivery, unless the return is the question."
+   ],
+   "prevent": [
+    "Show the refund rule next to the Pay button, with a box to tick.",
+    "Repeat it in the confirmation email.",
+    "Send refunds that you owe within a few days, and tell the customer the date.",
+    "Make it easy to reach you. Many people go to the bank because nobody answered."
+   ]
+  },
+  "subscription_canceled": {
+   "label": "“I canceled, and you still charged me”",
+   "prove": "The subscription was still active, and the customer knew how to cancel.",
+   "pieces": {
+    "physical": [
+     {
+      "id": "not_canceled",
+      "label": "A record that shows no cancellation before the payment date",
+      "short": "the record of the subscription",
+      "field": "cancellation_rebuttal",
+      "direct": true
+     },
+     {
+      "id": "used_after",
+      "label": "A log or visit after the payment date",
+      "short": "the use after the payment",
+      "field": "uncategorized_text",
+      "direct": true
+     },
+     {
+      "id": "cancel_policy",
+      "label": "The lines of your cancellation policy that apply",
+      "short": "the part of our cancellation policy that applies",
+      "field": "cancellation_policy",
+      "direct": false
+     },
+     {
+      "id": "cancel_shown",
+      "label": "Where the customer saw and accepted that policy before paying",
+      "short": "where the customer accepted that policy",
+      "field": "cancellation_policy_disclosure",
+      "direct": false
+     },
+     {
+      "id": "renewal_notice",
+      "label": "The reminder that you sent before the renewal",
+      "short": "the reminder before the renewal",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "digital": [
+     {
+      "id": "not_canceled",
+      "label": "A record that shows no cancellation before the payment date",
+      "short": "the record of the subscription",
+      "field": "cancellation_rebuttal",
+      "direct": true
+     },
+     {
+      "id": "used_after",
+      "label": "A log or visit after the payment date",
+      "short": "the use after the payment",
+      "field": "access_activity_log",
+      "direct": true
+     },
+     {
+      "id": "cancel_policy",
+      "label": "The lines of your cancellation policy that apply",
+      "short": "the part of our cancellation policy that applies",
+      "field": "cancellation_policy",
+      "direct": false
+     },
+     {
+      "id": "cancel_shown",
+      "label": "Where the customer saw and accepted that policy before paying",
+      "short": "where the customer accepted that policy",
+      "field": "cancellation_policy_disclosure",
+      "direct": false
+     },
+     {
+      "id": "renewal_notice",
+      "label": "The reminder that you sent before the renewal",
+      "short": "the reminder before the renewal",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "service": [
+     {
+      "id": "not_canceled",
+      "label": "A record that shows no cancellation before the payment date",
+      "short": "the record of the subscription",
+      "field": "cancellation_rebuttal",
+      "direct": true
+     },
+     {
+      "id": "used_after",
+      "label": "A log or visit after the payment date",
+      "short": "the use after the payment",
+      "field": "uncategorized_text",
+      "direct": true
+     },
+     {
+      "id": "cancel_policy",
+      "label": "The lines of your cancellation policy that apply",
+      "short": "the part of our cancellation policy that applies",
+      "field": "cancellation_policy",
+      "direct": false
+     },
+     {
+      "id": "cancel_shown",
+      "label": "Where the customer saw and accepted that policy before paying",
+      "short": "where the customer accepted that policy",
+      "field": "cancellation_policy_disclosure",
+      "direct": false
+     },
+     {
+      "id": "renewal_notice",
+      "label": "The reminder that you sent before the renewal",
+      "short": "the reminder before the renewal",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ]
+   },
+   "note": "Look for the cancellation in every inbox first. If they did cancel in time, give the money back.",
+   "leave_out": [
+    "Your full terms. Send only the lines that apply.",
+    "Reasons why the customer should have stayed."
+   ],
+   "prevent": [
+    "Put a Cancel button in the account, and email a confirmation.",
+    "Send a reminder before each yearly renewal, and before a trial ends.",
+    "Cancel in Stripe too, not only in your own system.",
+    "If someone cancels a day after a renewal, consider the refund."
+   ]
+  },
+  "duplicate": {
+   "label": "“I was charged twice”",
+   "prove": "The two payments were for two different things, or one was already refunded.",
+   "pieces": {
+    "physical": [
+     {
+      "id": "both_receipts",
+      "label": "Both receipts, with what was bought each time",
+      "short": "both receipts",
+      "field": "duplicate_charge_documentation",
+      "direct": true
+     },
+     {
+      "id": "difference",
+      "label": "In two sentences: how the two payments differ",
+      "short": "how the two payments differ",
+      "field": "duplicate_charge_explanation",
+      "direct": false
+     },
+     {
+      "id": "other_charge",
+      "label": "The ID of the other payment",
+      "short": "the ID of the other payment",
+      "field": "duplicate_charge_id",
+      "direct": false
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "digital": [
+     {
+      "id": "both_receipts",
+      "label": "Both receipts, with what was bought each time",
+      "short": "both receipts",
+      "field": "duplicate_charge_documentation",
+      "direct": true
+     },
+     {
+      "id": "difference",
+      "label": "In two sentences: how the two payments differ",
+      "short": "how the two payments differ",
+      "field": "duplicate_charge_explanation",
+      "direct": false
+     },
+     {
+      "id": "other_charge",
+      "label": "The ID of the other payment",
+      "short": "the ID of the other payment",
+      "field": "duplicate_charge_id",
+      "direct": false
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "service": [
+     {
+      "id": "both_receipts",
+      "label": "Both receipts, with what was bought each time",
+      "short": "both receipts",
+      "field": "duplicate_charge_documentation",
+      "direct": true
+     },
+     {
+      "id": "difference",
+      "label": "In two sentences: how the two payments differ",
+      "short": "how the two payments differ",
+      "field": "duplicate_charge_explanation",
+      "direct": false
+     },
+     {
+      "id": "other_charge",
+      "label": "The ID of the other payment",
+      "short": "the ID of the other payment",
+      "field": "duplicate_charge_id",
+      "direct": false
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ]
+   },
+   "note": "Check this one first. If you did charge twice, give the money back today.",
+   "leave_out": [
+    "Your refund policy, unless one of the two was returned.",
+    "Star reviews and the story of your business."
+   ],
+   "prevent": [
+    "Write what each payment is for on the receipt.",
+    "Make the Pay button work once, and make retries safe in your code.",
+    "Look once a week for two equal payments from one customer on one day."
+   ]
+  },
+  "general": {
+   "label": "No clear reason given",
+   "prove": "Ask the customer what is wrong. Then answer that.",
+   "pieces": {
+    "physical": [
+     {
+      "id": "tracking",
+      "label": "Carrier page with the delivery date and the full address",
+      "short": "the carrier's delivery page",
+      "field": "shipping_documentation",
+      "direct": true
+     },
+     {
+      "id": "product_page",
+      "label": "The product page as the customer saw it: words, photos, size",
+      "short": "the product page",
+      "field": "product_description",
+      "direct": true
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "policy",
+      "label": "The lines of your refund policy that apply, not the whole document",
+      "short": "the part of our refund policy that applies",
+      "field": "refund_policy",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "digital": [
+     {
+      "id": "log",
+      "label": "A log of sign-ins or downloads after the payment, with date, time and IP address",
+      "short": "the activity log",
+      "field": "access_activity_log",
+      "direct": true
+     },
+     {
+      "id": "product_page",
+      "label": "The product page as the customer saw it: words, photos, size",
+      "short": "the product page",
+      "field": "product_description",
+      "direct": true
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "policy",
+      "label": "The lines of your refund policy that apply, not the whole document",
+      "short": "the part of our refund policy that applies",
+      "field": "refund_policy",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ],
+    "service": [
+     {
+      "id": "work_done",
+      "label": "A signed work order, contract or attendance list with the date",
+      "short": "the signed work order",
+      "field": "service_documentation",
+      "direct": true
+     },
+     {
+      "id": "product_page",
+      "label": "The product page as the customer saw it: words, photos, size",
+      "short": "the product page",
+      "field": "product_description",
+      "direct": true
+     },
+     {
+      "id": "messages",
+      "label": "Whether the customer contacted you first, and what was said: only the messages that matter",
+      "short": "the messages with the customer",
+      "field": "customer_communication",
+      "direct": false
+     },
+     {
+      "id": "policy",
+      "label": "The lines of your refund policy that apply, not the whole document",
+      "short": "the part of our refund policy that applies",
+      "field": "refund_policy",
+      "direct": false
+     },
+     {
+      "id": "refunded",
+      "label": "Proof that you already sent the refund: date and amount",
+      "short": "proof of the refund",
+      "field": "refund_refusal_explanation",
+      "direct": true
+     },
+     {
+      "id": "withdrawn",
+      "label": "The customer or their bank confirms that the dispute was withdrawn",
+      "short": "the bank's confirmation that the dispute was withdrawn",
+      "field": "customer_communication",
+      "direct": true
+     }
+    ]
+   },
+   "note": "Stripe calls these rare for cards, and says to contact the customer.",
+   "leave_out": [
+    "Everything that you have. Guessing buries the one page that helps."
+   ],
+   "prevent": [
+    "Send receipts that people can reply to.",
+    "Put a name on card statements that customers know."
+   ]
+  }
+ }
+}
