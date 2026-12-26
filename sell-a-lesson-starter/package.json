@@ -1,0 +1,18 @@
+{
+  "name": "sell-a-lesson",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sell a video so that only the people who paid can watch it. Reference code for Stripe Checkout and Mux signed playback.",
+  "license": "MIT",
+  "author": "Michael Stanat",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "demo": "node --disable-warning=ExperimentalWarning demo.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.mjs",
+    "types": "tsc -p tsconfig.json",
+    "start": "node --disable-warning=ExperimentalWarning --env-file=.env src/server.mjs"
+  },
+  "dependencies": { "@mux/ts": "16.8.0", "stripe": "23.4.0" },
+  "devDependencies": { "@types/node": "22.19.3", "typescript": "5.9.3" }
+}

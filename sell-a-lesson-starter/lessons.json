@@ -1,0 +1,4 @@
+[
+  { "id": "pan-sauce", "title": "The sauce that saves any dinner", "teacher": "Rosa", "about": "Four minutes at the stove. You need one pan, some stock and a little butter.", "price": 1900, "minutes": 4, "taste": 20, "playbackId": "YOUR_SIGNED_PLAYBACK_ID" },
+  { "id": "first-chords", "title": "Your first two guitar chords", "teacher": "Theo", "about": "Two fingers, one shape. You will play both chords before the video ends.", "price": 2900, "minutes": 6, "taste": 20, "playbackId": "YOUR_OTHER_SIGNED_PLAYBACK_ID" }
+]

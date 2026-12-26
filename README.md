@@ -21,3 +21,5 @@ The examples are educational reference implementations, not production services,
 Each starter includes its own MIT license.
 
 - [How much of this sale is really yours?](https://agenticfinancehq.com/resources/how-much-of-this-sale-is-yours) ([share-a-sale-starter](share-a-sale-starter/))
+
+- [Turn what you know into a business](https://agenticfinancehq.com/resources/turn-what-you-know-into-a-business) ([sell-a-lesson-starter](sell-a-lesson-starter/))
